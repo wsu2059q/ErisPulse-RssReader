@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "ErisPulse-RssReader"
-version = "1.2.0"
+version = "1.2.1"
 description = "RSS订阅器模块——在聊天中订阅任意RSS/Atom源，自动推送更新"
 readme = "README.md"
 requires-python = ">=3.10"
